@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 25,
+    "currency": "USD",
+    "duration": "Monthly",
+    "description": "Ideal for beginners and light workouts",
+    "features": [
+      "Gym equipment access",
+      "Cardio section access",
+      "Locker facility",
+      "Free body assessment",
+      "Workout guidance",
+      "Access to stretching area",
+      "Clean drinking water",
+      "Open 6 days a week"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "popular":"true",
+    "price": 45,
+    "currency": "USD",
+    "duration": "Monthly",
+    "description": "Perfect for regular gym users",
+    "features": [
+      "Full gym access",
+      "Strength & cardio equipment",
+      "Access to stretching & recovery area",
+      "Free Wi-Fi",
+      "Open 7 days a week"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": 70,
+    "currency": "USD",
+    "duration": "Monthly",
+    "description": "Best for advanced training and athletes",
+    "features": [
+      "Unlimited gym access",
+      "Advanced workout equipment",
+      "Locker, shower & sauna",
+      "Unlimited group classes",
+      "Weekly personal training",
+      "Personalized diet & nutrition plan",
+      "Recovery & massage zone access",
+      "Fitness progress tracking",
+      "Priority trainer support",
+      "VIP workout hours",
+      "Free Wi-Fi & refreshments"
+    ]
+  }
+]
